@@ -1,0 +1,2 @@
+# ServiceMate uses Python 3.10+ standard library only (zero third-party runtime dependencies).
+# Core modules used: sqlite3, dataclasses, json, urllib.request, unittest.
