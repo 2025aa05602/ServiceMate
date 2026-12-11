@@ -1,4 +1,4 @@
-# ServiceMate — Office Facilities Desk (Group 108, Variant V01)
+# ServiceMate — Office Facilities Desk (Group 120, Variant V01)
 
 BITS Pilani WILP | AIMLCZG521 Conversational AI — Group Assignment 1
 
